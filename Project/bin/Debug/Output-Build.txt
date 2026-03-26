@@ -1,0 +1,7 @@
+﻿Build started...
+1>------ Build started: Project: DataBaseEF, Configuration: Debug Any CPU ------
+1>  DataBaseEF -> C:\Users\dell\source\DataBaseEF\bin\Debug\DataBaseEF.dll
+2>------ Build started: Project: Project, Configuration: Debug Any CPU ------
+2>C:\Program Files\Microsoft Visual Studio\2022\Professional\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets(2304,5): warning MSB3274: The primary reference "C:\Users\dell\source\DataBaseEF\bin\Debug\DataBaseEF.dll" could not be resolved because it was built against the ".NETFramework,Version=v4.8" framework. This is a higher version than the currently targeted framework ".NETFramework,Version=v4.7.2".
+2>C:\Users\dell\source\Project\Program.cs(3,7,3,17): error CS0246: The type or namespace name 'DataBaseEF' could not be found (are you missing a using directive or an assembly reference?)
+========== Build: 1 succeeded, 1 failed, 3 up-to-date, 0 skipped ==========

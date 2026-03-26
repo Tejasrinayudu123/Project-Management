@@ -1,0 +1,131 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "78a4a6e3-618e-4cf9-8184-66516f049371": {
+      "ProjectGuid": "78a4a6e3-618e-4cf9-8184-66516f049371",
+      "DisplayName": "Project",
+      "ColorIndex": 0
+    },
+    "4ecd4ec2-4aa4-4efc-aaa3-5ffe2ca31a67": {
+      "ProjectGuid": "4ecd4ec2-4aa4-4efc-aaa3-5ffe2ca31a67",
+      "DisplayName": "BusinessLogic",
+      "ColorIndex": 1
+    },
+    "8707e200-b678-4a68-b225-2b22815cc58a": {
+      "ProjectGuid": "8707e200-b678-4a68-b225-2b22815cc58a",
+      "DisplayName": "NunitTest",
+      "ColorIndex": 2
+    },
+    "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3": {
+      "ProjectGuid": "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3",
+      "DisplayName": "Miscellaneous Files",
+      "ColorIndex": -1
+    },
+    "ccb64bf8-5c82-4c68-8a62-8477f42c7e94": {
+      "ProjectGuid": "ccb64bf8-5c82-4c68-8a62-8477f42c7e94",
+      "DisplayName": "DatabaseAccessLayer",
+      "ColorIndex": 3
+    },
+    "2fde778b-38b6-44fe-a78d-70a073c87ec4": {
+      "ProjectGuid": "2fde778b-38b6-44fe-a78d-70a073c87ec4",
+      "DisplayName": "DataAccessLayer",
+      "ColorIndex": 4
+    },
+    "5389d06f-e607-46e3-acc6-c4d5869dd140": {
+      "ProjectGuid": "5389d06f-e607-46e3-acc6-c4d5869dd140",
+      "DisplayName": "DAL",
+      "ColorIndex": 5
+    },
+    "0ebfb5c4-a7f2-46a7-92cb-bef3f7f57720": {
+      "ProjectGuid": "0ebfb5c4-a7f2-46a7-92cb-bef3f7f57720",
+      "DisplayName": "UI",
+      "ColorIndex": 6
+    },
+    "fa3ab31f-c7ce-465b-a063-ad0b047846f6": {
+      "ProjectGuid": "fa3ab31f-c7ce-465b-a063-ad0b047846f6",
+      "DisplayName": "PPM.UI",
+      "ColorIndex": 7
+    },
+    "5fc81030-8a96-49f8-abe7-64346562b231": {
+      "ProjectGuid": "5fc81030-8a96-49f8-abe7-64346562b231",
+      "DisplayName": "PPM.DB.EF",
+      "ColorIndex": 8
+    },
+    "fe76da1c-88b6-4038-9776-7f4f10f9defe": {
+      "ProjectGuid": "fe76da1c-88b6-4038-9776-7f4f10f9defe",
+      "DisplayName": "PPM.DB.EF",
+      "ColorIndex": 9
+    },
+    "5a726ac1-8542-4f6e-ac73-2840e0dad0f6": {
+      "ProjectGuid": "5a726ac1-8542-4f6e-ac73-2840e0dad0f6",
+      "DisplayName": "PPM_DB_EF",
+      "ColorIndex": 10
+    },
+    "05fa9855-8f10-4733-afb8-96579c57cf4c": {
+      "ProjectGuid": "05fa9855-8f10-4733-afb8-96579c57cf4c",
+      "DisplayName": "NunitTesting",
+      "ColorIndex": 11
+    },
+    "9a3f1291-0d6d-41d1-8c0d-a103a47e0fbc": {
+      "ProjectGuid": "9a3f1291-0d6d-41d1-8c0d-a103a47e0fbc",
+      "DisplayName": "PPM_EF",
+      "ColorIndex": 12
+    },
+    "413bcfdd-8883-4013-af5a-42c420d059ea": {
+      "ProjectGuid": "413bcfdd-8883-4013-af5a-42c420d059ea",
+      "DisplayName": "PPM_DB_EF",
+      "ColorIndex": 13
+    },
+    "429d39d6-3e01-40e4-877e-b14a987e7727": {
+      "ProjectGuid": "429d39d6-3e01-40e4-877e-b14a987e7727",
+      "DisplayName": "PPM_DB_EF",
+      "ColorIndex": 14
+    },
+    "a160b740-9ce3-49e2-a4ab-c888e93b98aa": {
+      "ProjectGuid": "a160b740-9ce3-49e2-a4ab-c888e93b98aa",
+      "DisplayName": "DataBaseEF",
+      "ColorIndex": 15
+    },
+    "077fef8c-45ba-4f05-8ec1-2dc2138aa8ab": {
+      "ProjectGuid": "077fef8c-45ba-4f05-8ec1-2dc2138aa8ab",
+      "DisplayName": "DBEF_PPM",
+      "ColorIndex": 0
+    },
+    "188d3e1a-90a7-4c5c-87e1-15fcba0dd930": {
+      "ProjectGuid": "188d3e1a-90a7-4c5c-87e1-15fcba0dd930",
+      "DisplayName": "Project_EF",
+      "ColorIndex": 1
+    },
+    "010504ed-b048-45f2-8558-516142cb9e19": {
+      "ProjectGuid": "010504ed-b048-45f2-8558-516142cb9e19",
+      "DisplayName": "DB_EF",
+      "ColorIndex": 2
+    },
+    "3b42a307-b216-4996-b6b9-a06b0efbd2b3": {
+      "ProjectGuid": "3b42a307-b216-4996-b6b9-a06b0efbd2b3",
+      "DisplayName": "ADD",
+      "ColorIndex": 3
+    },
+    "0d237671-1c59-4042-9d3a-8563e59f4cf0": {
+      "ProjectGuid": "0d237671-1c59-4042-9d3a-8563e59f4cf0",
+      "DisplayName": "Add",
+      "ColorIndex": 4
+    },
+    "bcfdb50e-f451-4529-818f-33894aaf3cd4": {
+      "ProjectGuid": "bcfdb50e-f451-4529-818f-33894aaf3cd4",
+      "DisplayName": "Add",
+      "ColorIndex": 5
+    },
+    "f9435ef5-cf90-471b-8eef-1ec5d8231f19": {
+      "ProjectGuid": "f9435ef5-cf90-471b-8eef-1ec5d8231f19",
+      "DisplayName": "Add",
+      "ColorIndex": 6
+    },
+    "395e30ff-0262-44e7-85e2-abf43cc63683": {
+      "ProjectGuid": "395e30ff-0262-44e7-85e2-abf43cc63683",
+      "DisplayName": "Web",
+      "ColorIndex": 7
+    }
+  },
+  "NextColorIndex": 8
+}

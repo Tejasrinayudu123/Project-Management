@@ -1,0 +1,168 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\dell\\source\\NunitTest\\NunitTest.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\dell\\source\\BusinessLogic\\BusinessLogic.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\dell\\source\\BusinessLogic\\BusinessLogic.csproj",
+        "projectName": "BusinessLogic",
+        "projectPath": "C:\\Users\\dell\\source\\BusinessLogic\\BusinessLogic.csproj",
+        "frameworks": {
+          "net472": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net472": {}
+      }
+    },
+    "C:\\Users\\dell\\source\\DAL\\DAL.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\dell\\source\\DAL\\DAL.csproj",
+        "projectName": "DAL",
+        "projectPath": "C:\\Users\\dell\\source\\DAL\\DAL.csproj",
+        "frameworks": {
+          "net472": {
+            "projectReferences": {
+              "C:\\Users\\dell\\source\\BusinessLogic\\BusinessLogic.csproj": {
+                "projectPath": "C:\\Users\\dell\\source\\BusinessLogic\\BusinessLogic.csproj"
+              },
+              "C:\\Users\\dell\\source\\PPM.UI\\PPM.UI.csproj": {
+                "projectPath": "C:\\Users\\dell\\source\\PPM.UI\\PPM.UI.csproj"
+              }
+            }
+          }
+        }
+      },
+      "frameworks": {
+        "net472": {}
+      }
+    },
+    "C:\\Users\\dell\\source\\NunitTest\\NunitTest.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\dell\\source\\NunitTest\\NunitTest.csproj",
+        "projectName": "NunitTest",
+        "projectPath": "C:\\Users\\dell\\source\\NunitTest\\NunitTest.csproj",
+        "packagesPath": "C:\\Users\\dell\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\dell\\source\\NunitTest\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\dell\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "C:\\Users\\dell\\source\\BusinessLogic\\BusinessLogic.csproj": {
+                "projectPath": "C:\\Users\\dell\\source\\BusinessLogic\\BusinessLogic.csproj"
+              },
+              "C:\\Users\\dell\\source\\Project\\Project.csproj": {
+                "projectPath": "C:\\Users\\dell\\source\\Project\\Project.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[16.11.0, )"
+            },
+            "NUnit": {
+              "target": "Package",
+              "version": "[3.13.2, )"
+            },
+            "NUnit3TestAdapter": {
+              "target": "Package",
+              "version": "[4.0.0, )"
+            },
+            "coverlet.collector": {
+              "target": "Package",
+              "version": "[3.1.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\dell\\source\\PPM.UI\\PPM.UI.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\dell\\source\\PPM.UI\\PPM.UI.csproj",
+        "projectName": "PPM.UI",
+        "projectPath": "C:\\Users\\dell\\source\\PPM.UI\\PPM.UI.csproj",
+        "frameworks": {
+          "net472": {
+            "projectReferences": {
+              "C:\\Users\\dell\\source\\BusinessLogic\\BusinessLogic.csproj": {
+                "projectPath": "C:\\Users\\dell\\source\\BusinessLogic\\BusinessLogic.csproj"
+              }
+            }
+          }
+        }
+      },
+      "frameworks": {
+        "net472": {}
+      }
+    },
+    "C:\\Users\\dell\\source\\Project\\Project.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\dell\\source\\Project\\Project.csproj",
+        "projectName": "Project",
+        "projectPath": "C:\\Users\\dell\\source\\Project\\Project.csproj",
+        "frameworks": {
+          "net472": {
+            "projectReferences": {
+              "C:\\Users\\dell\\source\\BusinessLogic\\BusinessLogic.csproj": {
+                "projectPath": "C:\\Users\\dell\\source\\BusinessLogic\\BusinessLogic.csproj"
+              },
+              "C:\\Users\\dell\\source\\DAL\\DAL.csproj": {
+                "projectPath": "C:\\Users\\dell\\source\\DAL\\DAL.csproj"
+              },
+              "C:\\Users\\dell\\source\\PPM.UI\\PPM.UI.csproj": {
+                "projectPath": "C:\\Users\\dell\\source\\PPM.UI\\PPM.UI.csproj"
+              }
+            }
+          }
+        }
+      },
+      "frameworks": {
+        "net472": {}
+      }
+    }
+  }
+}

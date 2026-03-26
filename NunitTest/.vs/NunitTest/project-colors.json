@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "209d04eb-2d2d-42f2-8572-56411c304218": {
+      "ProjectGuid": "209d04eb-2d2d-42f2-8572-56411c304218",
+      "DisplayName": "NunitTest",
+      "ColorIndex": 0
+    }
+  },
+  "NextColorIndex": 1
+}

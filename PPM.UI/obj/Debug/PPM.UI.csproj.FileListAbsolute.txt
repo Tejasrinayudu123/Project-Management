@@ -1,0 +1,9 @@
+C:\Users\dell\source\PPM.UI\bin\Debug\PPM.UI.dll
+C:\Users\dell\source\PPM.UI\bin\Debug\PPM.UI.pdb
+C:\Users\dell\source\PPM.UI\bin\Debug\BusinessLogic.dll
+C:\Users\dell\source\PPM.UI\bin\Debug\BusinessLogic.pdb
+C:\Users\dell\source\PPM.UI\obj\Debug\PPM.UI.csproj.AssemblyReference.cache
+C:\Users\dell\source\PPM.UI\obj\Debug\PPM.UI.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\PPM.UI\obj\Debug\PPM.UI.csproj.CopyComplete
+C:\Users\dell\source\PPM.UI\obj\Debug\PPM.UI.dll
+C:\Users\dell\source\PPM.UI\obj\Debug\PPM.UI.pdb

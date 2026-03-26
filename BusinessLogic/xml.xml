@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfProjects xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Projects>
+    <employeeToProject />
+    <projectId>1</projectId>
+    <projectName>1</projectName>
+    <startDate>2001-01-01T00:00:00</startDate>
+    <endDate>2001-01-01T00:00:00</endDate>
+    <description>1</description>
+  </Projects>
+</ArrayOfProjects>

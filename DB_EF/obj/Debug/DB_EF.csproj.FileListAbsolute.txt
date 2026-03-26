@@ -1,0 +1,12 @@
+C:\Users\dell\source\DB_EF\bin\Debug\DB_EF.dll.config
+C:\Users\dell\source\DB_EF\bin\Debug\DB_EF.dll
+C:\Users\dell\source\DB_EF\bin\Debug\DB_EF.pdb
+C:\Users\dell\source\DB_EF\bin\Debug\EntityFramework.dll
+C:\Users\dell\source\DB_EF\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\dell\source\DB_EF\bin\Debug\EntityFramework.xml
+C:\Users\dell\source\DB_EF\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\dell\source\DB_EF\obj\Debug\DB_EF.csproj.AssemblyReference.cache
+C:\Users\dell\source\DB_EF\obj\Debug\DB_EF.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\DB_EF\obj\Debug\DB_EF.csproj.CopyComplete
+C:\Users\dell\source\DB_EF\obj\Debug\DB_EF.dll
+C:\Users\dell\source\DB_EF\obj\Debug\DB_EF.pdb

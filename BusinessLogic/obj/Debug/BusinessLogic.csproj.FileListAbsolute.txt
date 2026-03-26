@@ -1,0 +1,6 @@
+C:\Users\dell\source\BusinessLogic\bin\Debug\BusinessLogic.dll
+C:\Users\dell\source\BusinessLogic\bin\Debug\BusinessLogic.pdb
+C:\Users\dell\source\BusinessLogic\obj\Debug\BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\BusinessLogic\obj\Debug\BusinessLogic.dll
+C:\Users\dell\source\BusinessLogic\obj\Debug\BusinessLogic.pdb
+C:\Users\dell\source\BusinessLogic\obj\Debug\BusinessLogic.csproj.AssemblyReference.cache
